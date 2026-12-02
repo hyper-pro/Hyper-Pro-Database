@@ -1802,6 +1802,15 @@
             font-size: 0.85rem !important;
         }
 
+        .card-container.list-layout .card > div:not(.button-group) {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .card-container.list-layout .card-links-list {
+            margin-bottom: 0;
+        }
+
         .card-container.list-layout .button-group {
             margin-top: 0;
             margin-left: auto;
@@ -1951,6 +1960,8 @@
             gap: 7px;
             margin-bottom: 18px;
             z-index: 2;
+            min-width: 0;
+            width: 100%;
         }
         .card-link-item {
             display: flex;
@@ -1961,6 +1972,8 @@
             border-radius: 8px;
             padding: 7px 10px;
             transition: all 0.2s;
+            min-width: 0;
+            max-width: 100%;
         }
         .card-link-item:hover {
             background: rgba(99,102,241,0.14);
@@ -1984,6 +1997,7 @@
             overflow: hidden;
             text-overflow: ellipsis;
             flex: 1;
+            min-width: 0;
         }
         .card-link-open {
             width: 26px;
